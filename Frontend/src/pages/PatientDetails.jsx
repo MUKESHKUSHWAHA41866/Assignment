@@ -104,12 +104,29 @@ export default function Patientdetails() {
                   <div className="mt-3 flex items-center gap-3">
                     {s.originalImageUrl && (
                       <img
-                        src={`http://localhost:5000${s.originalImageUrl}`}
+                        src={`https://assignment-eight-nu.vercel.app${s.originalImageUrl}`}
                         alt="orig"
                         className="w-24 h-24 object-cover rounded-lg border"
                       />
                     )}
+                    {/* {s.originalImageUrl && (
+                      <img
+                        src={`http://localhost:5000${s.originalImageUrl}`}
+                        alt="orig"
+                        className="w-24 h-24 object-cover rounded-lg border"
+                      />
+                    )} */}
                     {s.reportUrl && (
+                      <a
+                        href={`https://assignment-eight-nu.vercel.app${s.reportUrl}`}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-sm font-medium text-indigo-600 hover:underline"
+                      >
+                        Download Report
+                      </a>
+                    )}
+                    {/* {s.reportUrl && (
                       <a
                         href={`http://localhost:5000${s.reportUrl}`}
                         target="_blank"
@@ -118,7 +135,7 @@ export default function Patientdetails() {
                       >
                         Download Report
                       </a>
-                    )}
+                    )} */}
                   </div>
                 </motion.li>
               ))}

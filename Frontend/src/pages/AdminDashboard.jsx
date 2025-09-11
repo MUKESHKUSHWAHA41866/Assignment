@@ -27,7 +27,8 @@ export default function AdminDashboard(){
                 </div>
                 <div className="flex gap-2 items-center">
                   <Link to={`/admin/view/${s._id}`} className="text-blue-600">View / Annotate</Link>
-                  {s.reportUrl && <a className="text-green-600" href={`http://localhost:5000${s.reportUrl}`} target="_blank" rel="noreferrer">Report</a>}
+                  {/* {s.reportUrl && <a className="text-green-600" href={`http://localhost:5000${s.reportUrl}`} target="_blank" rel="noreferrer">Report</a>} */}
+                  {s.reportUrl && <a className="text-green-600" href={`https://assignment-eight-nu.vercel.app${s.reportUrl}`} target="_blank" rel="noreferrer">Report</a>}
                 </div>
               </div>
             </li>
