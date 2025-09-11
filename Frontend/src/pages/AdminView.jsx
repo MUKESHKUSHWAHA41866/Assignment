@@ -201,8 +201,11 @@ export default function AdminView() {
   const [isDrawing, setIsDrawing] = useState(false);
   const currentShapeRef = useRef(null);
   const stageImgUrl = submission?.originalImageUrl
-    ? `http://localhost:5000${submission.originalImageUrl}`
+    ? `https://assignment-eight-nu.vercel.app${submission.originalImageUrl}`
     : null;
+  // const stageImgUrl = submission?.originalImageUrl
+  //   ? `http://localhost:5000${submission.originalImageUrl}`
+  //   : null;
   const image = useImage(stageImgUrl);
 
   useEffect(() => {

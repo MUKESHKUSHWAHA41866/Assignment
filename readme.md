@@ -2,6 +2,10 @@
 
 ---
 
+**Test credentials** : email: mukesh@gmail.com      role is patient  Password: Mukesh@123
+
+**Admin**     email: Admin@gmail.com       role is admin , password: Mukesh@123
+
 **if you download and then run this first  changes the base url in frontend in different file like admindashboard and admin view ,Patientdashboard , patient details , upload file** 
 
 **Add env variable in backend**
@@ -124,7 +128,21 @@ S3_BUCKET=your-bucket-name
 ### 🔐 Auth
 
 1. **POST** `/auth/register` — Register new user (patient or admin)
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "password": "secret123",
+  "role": "patient"
+}
+
 2. **POST** `/auth/login` — Login, returns token + sets httpOnly cookie
+
+{
+  "email": "alice@example.com",
+  "password": "secret123"
+}
+
 3. **POST** `/auth/logout` — Logout, clears cookie
 
 ---
@@ -151,9 +169,21 @@ S3_BUCKET=your-bucket-name
 
    * Admin saves annotation JSON + annotated image
 
+   {
+  "annotationJson": { "shapes": [] },
+  "annotatedImageDataUrl": "data:image/png;base64,..."
+}
+
+
 9. **POST** `/submissions/:id/generate-report`
 
    * Admin generates PDF (with patient details + annotated image)
+
+   {
+  "message": "Report generated",
+  "reportUrl": "/reports/report_64f123abc.pdf"
+}
+
 
 ---
 
